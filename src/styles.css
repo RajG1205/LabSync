@@ -1,0 +1,217 @@
+@import "tailwindcss" source(none);
+@source "../src";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: "Manrope", "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", "SFMono-Regular", ui-monospace, SFMono-Regular, monospace;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-navy: var(--navy);
+  --color-navy-deep: var(--navy-deep);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-ring-offset-background: var(--background);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --shadow-soft: 0 1px 2px rgba(36, 44, 39, 0.04), 0 5px 16px -6px rgba(36, 44, 39, 0.09);
+  --shadow-lift: 0 5px 12px rgba(36, 44, 39, 0.06), 0 18px 34px -14px rgba(36, 44, 39, 0.16);
+}
+
+ :root {
+  --radius: 0.55rem;
+  /* Fieldwork palette: warm mineral neutrals, deep botanical green and clay. */
+  --navy: #26352f;
+  --navy-deep: #1d2924;
+  --background: #f5f2eb;
+  --foreground: #242c27;
+  --surface: #fbfaf6;
+  --card: #fffefa;
+  --card-foreground: #242c27;
+  --popover: #fffefa;
+  --popover-foreground: #242c27;
+  --primary: #315b49;
+  --primary-foreground: #fffefa;
+  --secondary: #e9e7dd;
+  --secondary-foreground: #26352f;
+  --muted: #eeece4;
+  --muted-foreground: #68736b;
+  --accent: #f1e2d5;
+  --accent-foreground: #794b35;
+  --destructive: #a43d32;
+  --destructive-foreground: #fffefa;
+  --success: #397253;
+  --success-foreground: #fffefa;
+  --warning: #a76a2e;
+  --warning-foreground: #fffefa;
+  --border: #dedbd1;
+  --input: #d2cec2;
+  --ring: #a85e3f;
+  --chart-1: #315b49;
+  --chart-2: #b66b49;
+  --chart-3: #b08a45;
+  --chart-4: #657d72;
+  --chart-5: #554c3f;
+  --sidebar: #26352f;
+  --sidebar-foreground: #f7f4ec;
+  --sidebar-primary: #d6a17e;
+  --sidebar-primary-foreground: #1d2924;
+  --sidebar-accent: #354a3f;
+  --sidebar-accent-foreground: #fffefa;
+  --sidebar-border: rgba(255, 255, 255, 0.13);
+  --sidebar-ring: #d6a17e;
+}
+
+.dark {
+  --navy: #18231e;
+  --navy-deep: #121b17;
+  --background: #171e1a;
+  --foreground: #f0eee6;
+  --surface: #202923;
+  --card: #232e27;
+  --card-foreground: #f0eee6;
+  --popover: #232e27;
+  --popover-foreground: #f0eee6;
+  --primary: #8db49a;
+  --primary-foreground: #17221b;
+  --secondary: #2c3931;
+  --secondary-foreground: #e8e9df;
+  --muted: #29352e;
+  --muted-foreground: #a4aea4;
+  --accent: #44372e;
+  --accent-foreground: #f1d5c1;
+  --destructive: #e27b6c;
+  --destructive-foreground: #241b18;
+  --success: #81b695;
+  --success-foreground: #17221b;
+  --warning: #d4a36a;
+  --warning-foreground: #241c14;
+  --border: rgba(236, 235, 224, 0.13);
+  --input: rgba(236, 235, 224, 0.2);
+  --ring: #d49a76;
+  --chart-1: #8db49a;
+  --chart-2: #d49a76;
+  --chart-3: #d0b16f;
+  --chart-4: #a4b7a8;
+  --chart-5: #c5b9a5;
+  --sidebar: #121b17;
+  --sidebar-foreground: #f0eee6;
+  --sidebar-primary: #d49a76;
+  --sidebar-primary-foreground: #17221b;
+  --sidebar-accent: #2c3931;
+  --sidebar-accent-foreground: #f0eee6;
+  --sidebar-border: rgba(236, 235, 224, 0.12);
+  --sidebar-ring: #d49a76;
+}
+
+@layer base {
+  * {
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    letter-spacing: -0.035em;
+    color: var(--color-foreground);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@utility panel {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-soft);
+}
+
+@utility tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@utility grid-backdrop {
+  background-image:
+    linear-gradient(
+      to right,
+      color-mix(in oklab, var(--color-border) 55%, transparent) 1px,
+      transparent 1px
+    ),
+    linear-gradient(
+      to bottom,
+      color-mix(in oklab, var(--color-border) 55%, transparent) 1px,
+      transparent 1px
+    );
+  background-size: 48px 48px;
+}
